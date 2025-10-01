@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Cloud Vibes Website</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #aee1f9, #ffffff);
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #2b6777;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+      z-index: 1;
+    }
+
+    .cloud {
+      position: absolute;
+      background: #fff;
+      border-radius: 50%;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      animation: float 40s linear infinite;
+    }
+
+    .cloud::before,
+    .cloud::after {
+      content: '';
+      position: absolute;
+      background: #fff;
+      border-radius: 50%;
+    }
+
+    .cloud::before {
+      width: 80%;
+      height: 80%;
+      top: -40%;
+      left: 10%;
+    }
+
+    .cloud::after {
+      width: 60%;
+      height: 60%;
+      top: -20%;
+      left: 60%;
+    }
+
+    @keyframes float {
+      from { transform: translateX(-200px); }
+      to { transform: translateX(100vw); }
+    }
+
+    /* Different cloud sizes */
+    .cloud.small { width: 80px; height: 50px; top: 20%; animation-duration: 30s; }
+    .cloud.medium { width: 120px; height: 70px; top: 40%; animation-duration: 50s; }
+    .cloud.large { width: 200px; height: 100px; top: 60%; animation-duration: 70s; }
+  </style>
+</head>
+<body>
+  <!-- Floating clouds -->
+  <div class="cloud small"></div>
+  <div class="cloud medium"></div>
+  <div class="cloud large"></div>
+
+  <!-- Your name in the center -->
+  <h1>Hello, my name is <span style="color:#52ab98;">Ebsiy Anslem</span> ☁️</h1>
+</body>
+</html>
